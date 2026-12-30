@@ -4,7 +4,7 @@ Kata 1 de Ingeniería de Software 2 (ULPGC). Es un microproyecto Java pensado pa
 
 El programa crea un objeto `Student` con un nombre y una fecha de nacimiento, calcula su edad en años y la muestra por consola.
 
-**Vídeo explicativo (máximo 7 minutos):** [PENDIENTE: pegar aquí el enlace]
+**Vídeo explicativo (máximo 7 minutos):** [https://youtu.be/AWMf2x059kE]
 
 ## Requisitos y dependencias
 
